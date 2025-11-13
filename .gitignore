@@ -1,0 +1,21 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data files
+data/
+*.csv
+
+data/*.csv
+!data/README.md
+
+
+# OS files
+.DS_Store
+
+# VSCode
+.vscode/
